@@ -1,4 +1,4 @@
-## How to setup this application ?
+## Installing application
 
 ### Server Requirement
 
@@ -8,8 +8,16 @@ Require Mysql 5.5 or higher
 
 ### Install with composer
 
+Do a: 
 ``composer create-project lefuturiste/urlshortener``
+for download the project
 
-#### Import databases
+Move in directory: 
+``cd urlshortener``
 
-Import `urls.sql` witch is the only table you need for this application. Import it on your mysql database.
+Run command line installer
+``php installer setup``
+
+In installer, anwser the question by your own configuration like: mysql database username, password and name of database.
+
+Just follow the installer!
