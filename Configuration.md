@@ -1,23 +1,17 @@
-## Installing application
+## Configuration
+ 
+ Use `.env` file for set the configuation.
 
-### Server Requirement
-
-Require PHP 7.0 or higher
-
-Require Mysql 5.5 or higher
-
-### Install with composer
-
-Do a: 
-``composer create-project lefuturiste/urlshortener``
-for download the project
-
-Move in directory: 
-``cd urlshortener``
-
-Run command line installer
-``php installer setup``
-
-In installer, anwser the question by your own configuration like: mysql database username, password and name of database.
-
-Just follow the installer!
+`APP_DEBUG` => true/false => enable debug mode (if this enabled, the details of slim application error will be showed)
+    
+`BASE_REDIRECT_URL` => http://example.com => The url will be redirect for fallback
+    
+`API_AUTH` => username:password => Authentification storage for api
+    
+`MYSQL_HOST` => Host for mysql
+    
+`MYSQL_USERNAME` => The username of mysql
+    
+`MYSQL_PASSWORD` => The username of mysql
+    
+`MUYSQL_DATABASE` => The database of mysql
